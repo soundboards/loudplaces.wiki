@@ -14,6 +14,8 @@ https://scotch.io/tutorials/build-a-real-time-twitter-stream-with-node-and-react
 
 http://mongoosejs.com/
 
+Been building models using constructors instead of `exports`, and it seems more readable:
+http://book.mixu.net/node/ch6.html
 
 Backend
 - Express
